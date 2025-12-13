@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Notes & Reminders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Student Notes & Reminders</h1>
+      <div class="meta">Local demo — replace API_BASE in <code>script.js</code> with your Render URL after deploy.</div>
+    </header>
+
+    <section class="form">
+      <input id="title" placeholder="Title" />
+      <input id="category" placeholder="Category (School, Personal...)" />
+      <textarea id="content" placeholder="Write your note..."></textarea>
+      <div class="row">
+        <input id="reminder" type="datetime-local" />
+        <button id="saveBtn">Add Note</button>
+      </div>
+    </section>
+
+    <section class="filters">
+      <select id="filterCategory">
+        <option value="">All categories</option>
+        <option>School</option>
+        <option>Personal</option>
+        <option>Work</option>
+      </select>
+      <select id="filterCompleted">
+        <option value="">All</option>
+        <option value="false">Active</option>
+        <option value="true">Completed</option>
+      </select>
+      <button id="refresh">Refresh</button>
+    </section>
+
+    <section id="notesList" class="notes"></section>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
